@@ -1,0 +1,57 @@
+{
+  "name": "UK Beauty",
+  "url": "https://ukbeauty.org",
+  "tagline": "Nhà phân phối Mydaybe tại Gia Lai",
+  "announcement": "Nhà phân phối Mydaybe tại Gia Lai – Chăm sóc làn da khỏe đẹp cùng tinh hoa mỹ phẩm Việt!",
+  "description": "UK Beauty – cửa hàng mỹ phẩm tại Gia Lai, nhà phân phối Mydaybe: giải pháp chăm sóc da mụn, nám, thâm sẹo và da nhạy cảm từ tinh hoa mỹ phẩm Việt.",
+  "locale": "vi_VN",
+  "imageBase": "https://cdn.shopify.com/s/files/1/1016/6203/2153/",
+  "logo": "/assets/site/logo.webp",
+  "ogImage": "/assets/site/logo.webp",
+  "contact": {
+    "email": "ukmydaybe@gmail.com",
+    "street": "172/65 Đường An Dương Vương",
+    "region": "Gia Lai",
+    "country": "VN"
+  },
+  "social": {
+    "facebook": "https://facebook.com/mydaybeGL",
+    "messenger": "https://m.me/mydaybeGL",
+    "shopee": "https://s.shopee.vn/6fg9dyDVCB"
+  },
+  "hero": {
+    "image": "/assets/site/hero.webp",
+    "badge": "Tưng bừng khai trương giảm 10%",
+    "title": "Vui lòng khách đến, hài lòng khách mua",
+    "subtitle": "UK Beauty – Tận tâm chăm sóc, trọn vẹn niềm tin"
+  },
+  "brand": {
+    "name": "Mydaybe",
+    "text": "Mydaybe là thương hiệu dược mỹ phẩm thuộc Công ty TNHH TraMy Behesa Việt Nam (tiền thân là Mỹ phẩm Thiên nhiên Trà My). Hãng tập trung vào các giải pháp chăm sóc da khoa học, sử dụng các thành phần nhập khẩu từ châu Âu, đặc biệt hỗ trợ các tình trạng như mụn và nám."
+  },
+  "home": {
+    "bestSellers": [
+      "bong-tay-trang-beads-150m",
+      "v-biome-dung-dich-ve-sinh-phu-nu-dang-bot-100ml",
+      "kem-nghe-manuka-mydaybe-32g",
+      "sua-rua-mat-neem-extract-mydaybe-150g",
+      "zero-cream-kem-cham-mun-mydaybe",
+      "serum-hydrate-and-repair-mydaybe",
+      "retinol-lipodisq-mydaybe-15g",
+      "serum-retinol-lipodisq-mydaybe-35g"
+    ],
+    "newArrivals": [
+      "ecto-toner-mydaybe-100ml",
+      "v-biome-dung-dich-ve-sinh-phu-nu-dang-bot-100ml",
+      "kem-nghe-manuka-mydaybe-32g",
+      "sua-rua-mat-neem-extract-mydaybe-150g"
+    ],
+    "featuredCollections": [
+      "mydaybe",
+      "da-mong-kich-ung-va-ngua",
+      "da-mun-nhay-cam",
+      "da-mun-tham-seo",
+      "da-nam-nhay-cam"
+    ]
+  }
+}

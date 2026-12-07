@@ -1,0 +1,15 @@
+{
+  "name": "ukbeauty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UK Beauty – website tĩnh (HTML/CSS/JS thuần, SPA + prerender) chạy trên Cloudflare Pages",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "images": "uv run scripts/download_images.py",
+    "preview": "npx wrangler pages dev dist",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name ukbeauty"
+  }
+}
